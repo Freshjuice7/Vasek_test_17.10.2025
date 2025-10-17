@@ -2,10 +2,10 @@ public class Main {
     public static void main(String[] args) {
 
 
-        CloudCompute compute1 = new CloudCompute("idos",10);
-        CloudCompute compute2 = new CloudCompute("icanteen",100);
-        CloudStorage cloud1 = new CloudStorage("Icloud",5);
-        CloudStorage cloud2 = new CloudStorage("GoogleDrive",12);
+        CloudCompute compute1 = new CloudCompute("idos", 10);
+        CloudCompute compute2 = new CloudCompute("icanteen", 100);
+        CloudStorage cloud1 = new CloudStorage("Icloud", 5);
+        CloudStorage cloud2 = new CloudStorage("GoogleDrive", 12);
         CloudManager cloudManager = new CloudManager();
 
         cloudManager.pridejSluzbu(compute1);
@@ -33,9 +33,5 @@ public class Main {
         cloudManager.vypisInformace();
 
 
-
-
-
-
-        }
     }
+}

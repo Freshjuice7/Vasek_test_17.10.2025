@@ -1,4 +1,4 @@
-public class CloudStorage implements ICloudService{
+public class CloudStorage implements ICloudService {
     private String nazev;
     private double cenaZaGB;
     private int pocetSpusteni;
@@ -15,7 +15,7 @@ public class CloudStorage implements ICloudService{
     public void spustSluzbu() {
         System.out.println("Uložiště bylo spuštěno");
         System.out.println("--------------------");
-        pocetSpusteni +=1;
+        pocetSpusteni += 1;
 
     }
 
@@ -28,10 +28,10 @@ public class CloudStorage implements ICloudService{
 
     @Override
     public int vypocitejNaklady(int pocetGB) {
-        if(pocetGB>100){
-            double celkem = pocetGB*cenaZaGB*2;
-        } else if (pocetGB<5) {
-            double celkem = (pocetGB*cenaZaGB)-10;
+        if (pocetGB > 100) {
+            double celkem = pocetGB * cenaZaGB * 2;
+        } else if (pocetGB < 5) {
+            double celkem = (pocetGB * cenaZaGB) - 10;
         }
 
 
@@ -43,11 +43,9 @@ public class CloudStorage implements ICloudService{
     }
 
 
-
     public int getCenaZaGB() {
-        return (int)cenaZaGB;
+        return (int) cenaZaGB;
     }
-
 
 
     public int getPocetSpusteni() {

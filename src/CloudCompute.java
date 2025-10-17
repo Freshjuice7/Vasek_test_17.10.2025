@@ -1,4 +1,4 @@
-public class CloudCompute implements ICloudService{
+public class CloudCompute implements ICloudService {
     private String nazev;
     private double cenaZaHodinu;
 
@@ -25,7 +25,7 @@ public class CloudCompute implements ICloudService{
 
     @Override
     public int vypocitejNaklady(int hodiny) {
-      double celkem = hodiny*cenaZaHodinu;
+        double celkem = hodiny * cenaZaHodinu;
 
 
         return (int) celkem;
